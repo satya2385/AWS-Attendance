@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Admin Dashboard</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  </head>
+  <body>
+    <h2>Submitted Students</h2>
+    <button id="logoutBtn">Logout</button>
+    <button id="downloadExcelBtn">Download Excel</button>
+    <div style="overflow-x: auto; max-width: 100%">
+      <table border="1" id="studentsTable">
+        <thead>
+          <!-- All headers as I shared before -->
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <script type="module" src="js/adminDashboard.js"></script>
+  </body>
+</html>
